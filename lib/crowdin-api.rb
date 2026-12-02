@@ -16,7 +16,6 @@ end
 
 # Libs
 require 'json'
-require 'open-uri'
 require 'rest-client'
 
 # Core modules

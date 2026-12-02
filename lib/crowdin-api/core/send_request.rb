@@ -52,14 +52,16 @@ module Crowdin
         end
 
         def download_file(url)
-          download    = URI.parse(url).open
+          download    = RestClient::Request.execute(method: :get, url: url, raw_response: true)
           destination = @file_destination
 
-          IO.copy_stream(download, destination)
+          IO.copy_stream(download.file.path, destination)
 
           destination
         rescue StandardError => e
           @errors << "Something went wrong while downloading file. Details - #{e.message}"
+        ensure
+          download.file.close!
         end
     end
   end
