@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    crowdin-api (1.15.1)
+    crowdin-api (1.15.2)
       logger
       rest-client (>= 2.0.0, < 2.2.0)
 
