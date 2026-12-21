@@ -35,7 +35,7 @@ Crowdin API is a full-featured RESTful API that helps you to integrate localizat
 Add this line to your application's Gemfile:
 
 ```gemfile
-gem 'crowdin-api', '~> 1.15.2'
+gem 'crowdin-api', '~> 1.15.3'
 ```
 
 And then execute:
